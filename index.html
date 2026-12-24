@@ -193,6 +193,7 @@ th{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mu
 .dot.on{background:var(--ok);border-color:var(--ok);color:#fff}
 .senior .warm label{padding:16px;font-size:1.15rem}
 .senior .warm input{width:34px;height:34px}
+.senior .warm label{flex-wrap:wrap}.senior .warm .t{flex:1 1 calc(100% - 50px)}.senior .warm label .vid{flex:1 1 100%}
 .senior .big{font-size:1.9rem;padding:22px}
 .senior .session h2{font-size:2.8rem}
 
@@ -268,6 +269,29 @@ const EX = {
   curl_exc_trx:{n:'Curl excéntrico con TRX',v:YT('shorts/uCYGKOvcKs8'),t:'reps',how:'Talones en las asas del TRX, cadera arriba. Jala con las dos piernas y estira con una sola en 4-5 segundos. Si alguien te sujeta los tobillos, haz curl nórdico.',why:'Sustituye al curl nórdico (Ben Patrick): protege isquiotibiales y rodilla.'},
   plancha_lat_pierna:{n:'Plancha lateral con elevación de pierna',v:YT('shorts/oCCFAUHgqZ8'),t:'ck',how:'Plancha lateral en el codo y los pies; sube y baja la pierna de arriba.',why:'McGill. Abdomen lateral y glúteo medio.'},
   lagartijas:{n:'Lagartijas',v:YT('shorts/Qv8ARgpagGk'),t:'reps',how:'Cuerpo recto, codos a 45°. Pies en el banco si son fáciles.',why:'Empujar con el propio peso.'},
+  // Hermana · bloque 2 (desde la semana 6): ejercicios nuevos para que no se aburra y siga progresando con 15 y 30 lb
+  h_skater:{n:'Saltos laterales de una pierna a la otra',v:YT('shorts/OvyzBNIIctc'),t:'ck',how:'Salta de lado de una pierna a la otra y cae suave sobre una sola, con la rodilla alineada con el pie. Quédate quieta al caer antes del siguiente salto.',why:'Galpin + Sims. Potencia de lado y el impacto que más fortalece el hueso. Caer en una pierna entrena a la rodilla a no irse hacia adentro.'},
+  h_pistol:{n:'Sentadilla a una pierna al banco',v:YT('shorts/wPBlwF93qI4'),t:'peso',how:'De pie frente al banco, una pierna estirada al frente. Baja en 4 segundos hasta tocar el banco sin dejarte caer y sube con la misma pierna. Cuando la semana lo pida, mancuerna pegada al pecho.',easy:'Pon la cuña encima del banco para bajar menos, o agárrate del TRX con una mano.',why:'Ben Patrick. Es la sentadilla más difícil que se puede hacer con poco peso: toda la carga va a una pierna, así que 15 lb aquí cuestan más que 30 en sentadilla normal.'},
+  h_zancada:{n:'Zancada hacia atrás con mancuernas',v:YT('shorts/Xt78MQd3P7U'),t:'peso',how:'Una mancuerna de 30 en cada mano. Da un paso largo hacia atrás, baja hasta casi tocar el piso con la rodilla y regresa empujando con el pie de adelante. En la semana 4, el pie de adelante va sobre la cuña para bajar más.',why:'Pierna y glúteo a un lado, más amable con la rodilla que la zancada hacia adelante. Desde la cuña, el rango más largo hace que las mismas 30 lb cuesten más.'},
+  h_curl1:{n:'Curl de pierna con pelota a una pierna',v:YT('shorts/hejnIbt1tJE'),t:'reps',how:'Acostada, un talón sobre la pelota y la otra pierna arriba. Sube la cadera y jala la pelota hacia el glúteo sin bajar la cadera; estira despacio.',easy:'Jala con las dos piernas y estira con una sola.',why:'Isquiotibiales fuertes protegen la rodilla y el ligamento cruzado. A una pierna es el doble de trabajo.'},
+  h_tuck:{n:'Rodillas al pecho con TRX',v:YT('shorts/bm81MXKDGrE'),t:'reps',how:'Plancha con las manos en el piso y los pies en las asas del TRX. Lleva las rodillas al pecho sin que la cadera suba mucho y vuelve a la plancha.',easy:'Hazlo en antebrazos o con menos repeticiones.',why:'Abdomen fuerte sosteniendo la plancha y moviendo las piernas, como en los deportes.'},
+  h_copen:{n:'Plancha lateral con la pierna en el banco',v:YT('shorts/RmnC8F6aAtM'),t:'ck',how:'De lado, apoyada en el codo. La pierna de arriba sobre el banco y la de abajo colgando. Sube la cadera en línea recta y sostén.',easy:'Con la rodilla de arriba en el banco en vez del pie (más corta).',why:'Plancha de Copenhague. Fortalece el abdomen lateral y la parte interna del muslo, que estabiliza la rodilla y la cadera.'},
+  h_press15:{n:'Press de pecho con repetición y media',v:YT('shorts/4yLL0toaUj4'),t:'peso',how:'Acostada en el banco. Baja las mancuernas al pecho, sube hasta la mitad, vuelve a bajar y luego sube completo: eso es una repetición. En las semanas 3 y 4 pasa a 30 lb con repeticiones normales.',easy:'Si con 30 lb no sacas 5, quédate con las de 15 y haz la repetición y media con pausa abajo.',why:'La repetición y media duplica el tiempo en la parte más difícil: así las de 15 dejan de sentirse livianas sin necesitar una mancuerna de 20.'},
+  h_trxrow1:{n:'Remo con TRX a un brazo',v:YT('shorts/Utn9V6ycVrk'),t:'reps',how:'Agarra un asa con una mano y inclínate hacia atrás con el cuerpo recto. Jala el pecho hacia la mano sin girar el cuerpo. Pies más cerca del ancla es más difícil.',why:'A un brazo, tu propio peso es mucho más que 30 lb para la espalda, y el abdomen trabaja para que no gires.'},
+  h_pressrod:{n:'Press de hombro con una rodilla en el piso',v:YT('shorts/2xpeQToaAzU'),t:'peso',how:'Una rodilla en el piso y el otro pie adelante. Aprieta glúteos y sube una mancuerna sobre la cabeza sin inclinarte; bájala despacio.',why:'Al estar arrodillada no puedes ayudarte con las piernas ni arquear la espalda: el hombro y el abdomen hacen todo el trabajo.'},
+  h_pullover:{n:'Pullover con una mancuerna de 30',v:YT('shorts/A0xPR47jn_0'),t:'peso',how:'Acostada en el banco, una mancuerna de 30 con las dos manos sobre el pecho. Llévala hacia atrás de la cabeza con los codos un poco doblados, sin arquear la espalda, y regresa.',why:'Trabaja la espalda ancha y el pecho a la vez; 30 lb con las dos manos es un buen peso aquí.'},
+  h_trxpush:{n:'Lagartijas con las manos en el TRX',v:YT('shorts/kk254v_5Aao'),t:'reps',how:'Manos en las asas del TRX, cuerpo recto e inclinado. Baja el pecho entre las manos sin que las asas se abran y empuja.',easy:'Ponte más vertical (pies más cerca del ancla) o haz lagartijas normales en el piso.',why:'Las asas se mueven, así que el hombro y el abdomen tienen que estabilizar: más difícil que una lagartija normal.'},
+  h_deadbug:{n:'Bicho muerto con pelota',v:YT('shorts/MyQNB6o2GL4'),t:'reps',how:'Acostada boca arriba, aprieta la pelota entre manos y rodillas. Estira un brazo y la pierna contraria sin soltar la pelota y sin despegar la espalda baja del piso.',why:'McGill. Abdomen fuerte sin doblar la columna; la pelota obliga a apretar todo el tiempo.'},
+  h_renegade:{n:'Remo en plancha con mancuernas',v:YT('shorts/_4anOEYFxkY'),t:'peso',how:'Plancha con las manos sobre las mancuernas de 15 y los pies abiertos. Jala una mancuerna hacia la cadera sin que el cuerpo gire; alterna.',why:'Espalda y abdomen a la vez: no dejar que la cadera gire es core de verdad.'},
+  h_latlunge:{n:'Zancada lateral con mancuerna',v:YT('shorts/2zLusTjhqb4'),t:'peso',how:'Mancuerna de 30 pegada al pecho. Da un paso grande al lado, baja sobre esa pierna con la otra estirada y regresa.',why:'Pierna a un lado en otra dirección: glúteo medio y aductores, que casi nunca se entrenan.'},
+  hipthrust1:{n:'Hip thrust a una pierna',v:YT('shorts/Vkwe0hvdk_k'),t:'peso',how:'Espalda alta en el banco, una pierna en el aire y la mancuerna de 30 en la cadera. Sube con una sola pierna y aprieta arriba.',why:'El mejor ejercicio para glúteo; a una pierna, las 30 lb pesan el doble.'},
+  h_suitcase:{n:'Caminar con una sola mancuerna',v:YT('shorts/zGcACuX4n_k'),t:'peso',how:'Una mancuerna de 30 en una sola mano. Camina derecha sin inclinarte hacia el lado del peso. Cambia de mano a la mitad.',why:'McGill + Dan John. El abdomen lateral trabaja para no doblarte: protege la espalda y mejora el agarre.'},
+  h_taps:{n:'Plancha tocando los hombros',v:YT('shorts/o403fbPkQXQ'),t:'reps',how:'Plancha alta con los pies abiertos. Toca un hombro con la mano contraria sin que la cadera se mueva; alterna.',why:'Abdomen anti-giro, igual que el remo en plancha pero sin peso.'},
+  // Abuelos · versión más difícil (desde la semana 13): más peso y equilibrio, nunca velocidad ni saltos
+  a_silla2:{n:'Levantarse de la silla con una botella',v:YT('shorts/sLpe-xozq3o'),how:'Abracen una botella de agua llena contra el pecho. Levántense rápido sin manos y, al bajar, hagan una pausa de 2 segundos casi sentados antes de sentarse.',easy:'Sin la botella, o con ayuda de las manos.',hard:'Botella grande abrazada, sin manos, con pausa antes de sentarse',why:'Vivifrail. El peso extra y la pausa hacen las piernas más fuertes para levantarse de cualquier lado.'},
+  a_encimera:{n:'Lagartijas en la encimera',v:YT('shorts/ndE10A50yHQ'),how:'Manos en una encimera firme de la cocina, cuerpo recto. Bajen el pecho en 3 segundos y empujen.',easy:'En la pared, como antes.',hard:'En la encimera, bajando en 3 segundos',why:'Más inclinados, los brazos cargan más peso del cuerpo: fuerza para levantarse del piso o de la cama.'},
+  a_puntas1:{n:'Puntas: subir con dos, bajar con uno',v:YT('shorts/XKcWmq2JSAw'),how:'Agarrados de la encimera, suban a las puntas con los dos pies, levanten uno y bajen despacio (3 segundos) con el otro.',easy:'Subir y bajar con los dos pies.',hard:'Bajar con un solo pie, en 3 segundos',why:'Tobillos y pantorrillas fuertes evitan tropiezos y caídas.'},
+  a_equil2:{n:'Equilibrio más difícil',v:YT('shorts/Xr6k2-KWoJ8'),how:'Siempre junto a la encimera y con alguien al lado: en un pie girando la cabeza despacio de lado a lado, 10-20 s por pie · caminar talón con punta 10 pasos llevando un vaso con agua · pies juntos 30 s · caminar de lado 10 pasos.',easy:'El equilibrio de antes, sin girar la cabeza ni llevar el vaso.',hard:'Girando la cabeza y llevando el vaso',why:'Programa Otago. Girar la cabeza y llevar algo en la mano es como caminar en la vida real: así se evitan caídas.'},
   // Abuelos
   a_calent:{n:'Calentamiento de pie',v:YT('shorts/qnzE_eCV_o8'),how:'De pie, agarrados del respaldo de la silla: marchar en el lugar 1 minuto · pararse de puntas y luego de talones, 10 veces · pasos al lado, 10 por lado · subir y bajar los brazos, 10 veces · pararse y sentarse de la silla despacio, 5 veces.',why:'Calienta las piernas, despierta el equilibrio y ensaya los movimientos de la rutina. Es de pie y con apoyo, como en Otago y Vivifrail.'},
   a_silla:{n:'Sentarse y levantarse de la silla',v:YT('shorts/RHWNty2hAms'),how:'Levántate rápido y siéntate despacio.',easy:'Con ayuda de las manos',hard:'Sin manos, bajando despacio',why:'Vivifrail. Es el ejercicio más importante: levantarse rápido evita caídas.'},
@@ -330,7 +354,9 @@ function buildParent(person, n, dd){
     total:36,cool:'Estira cadera (zancada), isquiotibiales con banda y respira lento 1 minuto acostado.'};
 }
 function buildHermana(n, dd){
-  const w = Math.floor(n/3)+1, d = dd||DAYS[n%3], cw = ((w-1)%5)+1, deload = cw===5;
+  const w = Math.floor(n/3)+1;
+  if(w>=6) return buildHermana2(n,dd);
+  const d = dd||DAYS[n%3], cw = ((w-1)%5)+1, deload = cw===5;
   const k = x => deload ? Math.max(1,Math.ceil(x/2)) : x;
   const dayEx = {
     A:[['salto_vertical',k(3),'5',60],['bulgara',k(4),'6-10 por lado',90],['press_pecho',k(4),'8-12 · bajada en 3 s',90],['sq_banda',k(3),'8-10',90,'Celeste'],['press_hombro1',k(3),'8-10 por lado',60],['bodysaw',k(3),'30 s',45]],
@@ -345,16 +371,69 @@ function buildHermana(n, dd){
   return {w,d,stage:{label:deload?'Semana ligera · recuperar':'Ciclo de 5 semanas · semana '+cw,deload},rirText:'Termina cada serie con 1-2 repeticiones de sobra',warm,warmDose,items:dayEx.map(toItem),notes,total:null,
     cool:'4 minutos de estiramientos de cadera, pecho y espalda.'};
 }
+// Bloque 2 de la hermana (desde la semana 6): programa nuevo y más exigente. Sube 4 semanas y la quinta es ligera.
+function buildHermana2(n, dd){
+  const w = Math.floor(n/3)+1, d = dd||DAYS[n%3], cw = ((w-1)%5)+1, deload = cw===5;
+  const k = x => deload ? Math.max(1,Math.ceil(x/2)) : x;
+  const wk = deload ? 1 : cw;
+  const qq = arr => arr[wk-1];
+  const dayEx = {
+    A:[['h_skater',k(4),qq(['5 por lado · quieta 2 s al caer','6 por lado · quieta 2 s al caer','6 por lado · más lejos y rápido','8 por lado · más lejos y rápido']),45],
+       ['h_pistol',k(4),qq(['6-8 por lado · bajada en 4 s · sin peso','6-8 por lado · bajada en 4 s · 15 lb al pecho','8 por lado · bajada en 4 s · 15 lb · pausa 1 s en el banco','6 por lado · bajada en 4 s · 30 lb al pecho']),90],
+       ['h_zancada',k(wk>=3?4:3),qq(['8 por lado · 2 de 30','10 por lado · 2 de 30','8 por lado · 2 de 30 · bajada en 3 s','8 por lado · 2 de 30 · pie adelante en la cuña']),75],
+       ['h_curl1',k(3),qq(['6 por lado','8 por lado','8 por lado · bajada en 3 s','10 por lado · bajada en 3 s']),45],
+       ['h_tuck',k(3),qq(['10','12','12 · pausa 1 s con rodillas al pecho','15']),0],
+       ['h_copen',k(3),qq(['15 s por lado','20 s por lado','25 s por lado','30 s por lado']),20]],
+    B:[['h_press15',k(4),qq(['8 · repetición y media · 15 lb','10 · repetición y media · 15 lb','6 · 30 lb · bajada en 3 s','8 · 30 lb']),0],
+       ['h_trxrow1',k(4),qq(['8 por lado','10 por lado','10 por lado · pausa 2 s','12 por lado · pies más cerca del ancla']),90],
+       ['h_pressrod',k(3),qq(['8 por lado · 15 lb','10 por lado · 15 lb · bajada en 3 s','12 por lado · 15 lb · bajada en 3 s','8 por lado · 15 lb · repetición y media']),0],
+       ['h_pullover',k(3),qq(['10 · 30 lb','12 · 30 lb','10 · 30 lb · bajada en 4 s','12 · 30 lb · bajada en 4 s']),75],
+       ['h_trxpush',k(3),qq(['6-8','8-10','8-10 · pausa 1 s abajo','10-12']),75],
+       ['h_deadbug',k(3),qq(['8 por lado','10 por lado','10 por lado · bajada en 3 s','12 por lado']),0],
+       ['bodysaw',k(3),qq(['30 s','35 s','40 s','45 s']),20]],
+    C:[['bulgara',k(4),qq(['8 por lado · 2 de 30','8 por lado · 2 de 30','10 por lado · 2 de 30','10 por lado · 2 de 30 · bajada en 3 s']),15],
+       ['h_renegade',k(4),qq(['6 por lado · 15 lb','6 por lado · 15 lb','8 por lado · 15 lb','8 por lado · 15 lb']),15],
+       ['h_latlunge',k(4),qq(['8 por lado · 30 lb','8 por lado · 30 lb','10 por lado · 30 lb','10 por lado · 30 lb']),15],
+       ['hipthrust1',k(4),qq(['10 por lado · 30 lb · 1 s arriba','10 por lado · 30 lb · 2 s arriba','12 por lado · 30 lb · 2 s arriba','12 por lado · 30 lb · 2 s arriba']),15],
+       ['h_suitcase',k(4),qq(['30 m por mano · 30 lb','30 m por mano · 30 lb','40 m por mano · 30 lb','40 m por mano · 30 lb']),15],
+       ['h_taps',k(4),qq(['20 toques','24 toques','30 toques','30 toques · pies juntos']),wk>=3?60:90]],
+  }[d];
+  const notes = [];
+  if(w===6 && !deload) notes.push('<b>Programa nuevo:</b> casi todos los ejercicios cambiaron. Las semanas 6 a 9 se ponen más difíciles cada semana; la 10 es ligera.');
+  if(d==='A') notes.push('<b>Core al final (6 min):</b> haz rodillas al pecho y enseguida la plancha lateral, sin descanso entre los dos. Repite 3 veces.');
+  if(d==='B') notes.push('<b>En parejas:</b> haz el press de pecho y enseguida el remo con TRX, descansa y repite. Igual con press de hombro y pullover. El core del final va igual: bicho muerto y body saw seguidos.');
+  if(d==='C') notes.push('<b>Circuito:</b> haz los 6 ejercicios seguidos, sin descanso entre ellos. Al terminar la vuelta descansa '+(wk>=3?'60':'90')+' s y repite. Marca cada serie al terminar cada vuelta.');
+  if(!deload) notes.push('<b>Si no te sale con buena técnica:</b> en cada ejercicio difícil dice "Si no te sale" con una versión más fácil. Úsala ese día y vuelve a intentar la difícil la siguiente vez.');
+  const warm = ['atras','tibial','cunasq','lateral','pullapart','saltosuave'];
+  const warmDose = {atras:'2 min',tibial:'20',cunasq:'10',lateral:'10 pasos por lado · tela celeste',pullapart:'15 · banda larga roja',saltosuave:'10'};
+  return {w,d,stage:{label:deload?'Semana ligera · recuperar':'Programa nuevo · semana '+cw+' de 4',deload},
+    rirText:deload?'Termina cada serie con 3 repeticiones de sobra':'Termina con 1 de sobra; la última serie, al máximo con buena técnica',warm,warmDose,items:dayEx.map(toItem),notes,total:null,
+    cool:'4 minutos de estiramientos de cadera, pecho y espalda.'};
+}
 function buildAbuelos(n){
   const w = Math.floor(n/3)+1;
   const sets = w<=2?1:w<=6?2:3;
   const hard = w>=9;
-  const label = w<=4?'Etapa 1 · Empezar fácil':w<=8?'Etapa 2 · Un poco más':'Etapa 3 · Versión más difícil';
+  // Desde la semana 13 (sesión 37): versión más difícil, dos cambios por semana, no todos de golpe.
+  const step = n>=36 ? Math.floor((n-36)/3)+1 : 0;
+  const label = step ? 'Etapa 4 · Más retador'+(step<4?' · cambio '+step+' de 4':'') : w<=4?'Etapa 1 · Empezar fácil':w<=8?'Etapa 2 · Un poco más':'Etapa 3 · Versión más difícil';
   const reps = {a_silla:'8-10',a_pared:'10',a_puntas:'10',a_remo:'10',a_rodilla:'10 por pierna',a_lado:'10 por pierna',a_escalon:'6 por pierna',a_curl:'10'};
-  const items = Object.keys(reps).map(id=>({id,sets,reps:reps[id],rest:60,mode:hard?'hard':'easy'}));
-  items.push({id:'a_equil',sets:1,reps:'5-10 minutos',rest:0});
-  if(w>=4) items.push({id:'a_piso',sets:1,reps:'1 vez, con alguien al lado',rest:0});
-  return {w,d:null,stage:{label},items,warm:['a_calent'],warmDose:{a_calent:'5 min'},notes:[],total:null,
+  const swap = {a_silla:['a_silla2','10 · pausa antes de sentarse',1],a_pared:['a_encimera','10-12 · bajando en 3 s',1],
+    a_puntas:['a_puntas1','10 por pie',2],a_escalon:['a_escalon','10 por pierna',2],
+    a_remo:['a_remo','10 · bajando en 3 s',3,'Banda más fuerte o botellas más pesadas'],a_curl:['a_curl','10 · bajando en 3 s',3,'Botellas más pesadas']};
+  const items = Object.keys(reps).map(id=>{
+    const sw = swap[id];
+    if(sw && step>=sw[2]) return {id:sw[0],sets:3,reps:sw[1],rest:60,mode:'hard',hard:sw[3]||'',nuevo:step===sw[2]};
+    return {id,sets,reps:reps[id],rest:60,mode:hard?'hard':'easy'};
+  });
+  items.push(step>=4 ? {id:'a_equil2',sets:1,reps:'5-10 minutos',rest:0,mode:'hard',nuevo:step===4} : {id:'a_equil',sets:1,reps:'5-10 minutos',rest:0});
+  if(w>=4) items.push({id:'a_piso',sets:1,reps:step>=4?'3 veces, con alguien al lado':'1 vez, con alguien al lado',rest:0,nuevo:step===4});
+  const notes = [];
+  if(step){
+    notes.push('<b>Versión más retadora:</b> cada semana cambian dos ejercicios (dice "Nuevo"). La meta es que se sienta como un 6 de 10, no más.');
+    notes.push('<b>Seguridad:</b> si hay mareo, dolor o falta de aire, paren y avisen a José. Si un ejercicio nuevo cuesta mucho, hagan la versión fácil que aparece abajo.');
+  }
+  return {w,d:null,stage:{label},items,warm:['a_calent'],warmDose:{a_calent:'5 min'},notes,total:null,
     cool:'Los otros días: 5 minutos de equilibrio y caminar lo que puedan.'};
 }
 function toItem(a){ return {id:a[0],sets:a[1],reps:a[2],rest:a[3],band:a[4]||''}; }
@@ -536,6 +615,7 @@ function renderEx(it,i){
       <div class="presc">${it.sets} × ${esc(it.reps)} ${it.rest?`<small>· descanso ${it.rest>=60?(it.rest/60)+' min':it.rest+' s'}</small>`:''}</div></div>${vidLink(it.id)}</div>
     ${player(it.id)}
     <p class="how">${esc(ex.how)}</p>
+    ${ex.easy?`<p class="how"><b>Si no te sale:</b> ${esc(ex.easy)}</p>`:''}
     ${lastTxt?`<div class="last">${lastTxt}</div>`:''}
     ${e.skip?`<div class="skipped">Hoy no lo hiciste.</div>`:`${bandSel}<div class="sets">${rows}</div>`}
     <div class="ex-foot"><details class="why"><summary>¿Por qué?</summary>${esc(ex.why)}</details>
@@ -544,12 +624,14 @@ function renderEx(it,i){
 }
 function renderSeniorEx(it,i){
   const ex = EX[it.id], e = exState(it.id,it.sets), done = isDone(it.id,it.sets);
-  const level = it.mode==='hard' ? ex.hard : ex.easy;
+  const level = it.mode==='hard' ? (it.hard||ex.hard) : ex.easy;
   return `<article class="ex ${done?'done':''}" id="ex-${it.id}">
     <div class="ex-head"><span class="ex-num">${done?'✓':i+1}</span><div class="ex-title"><h4>${esc(ex.n)}</h4>
       <div class="presc">${it.sets>1?it.sets+' veces · ':''}${esc(it.reps)}</div></div></div>
     <p class="how">${esc(ex.how)}</p>
+    ${it.nuevo?`<div class="last"><span class="up">Nuevo esta semana</span></div>`:''}
     ${level?`<div class="last">${it.mode==='hard'?'Versión más difícil':'Versión fácil'}: <b>${esc(level)}</b></div>`:''}
+    ${it.mode==='hard'&&ex.easy?`<div class="last">Si cuesta mucho: <b>${esc(ex.easy)}</b></div>`:''}
     ${vidLink(it.id)}
     ${player(it.id)}
     ${e.skip?`<div class="skipped">Hoy no lo hicieron.</div>`:`<div class="dots">${e.sets.map((s,k)=>`<button class="dot ${s.ok?'on':''}" data-tick="${it.id}" data-k="${k}" aria-label="Vez ${k+1} hecha">${s.ok?'✓':k+1}</button>`).join('')}</div>`}
